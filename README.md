@@ -8,6 +8,9 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Huzaifashah08)
 
+
+<img src="https://camo.githubusercontent.com/e3f98646b71c4e615131c1a64c8bba22ab1038ed9875f57925f0631ac4eb6006/68747470733a2f2f63646e2e706978616261792e636f6d2f616e696d6174696f6e2f323032342f30352f31362f32312f34352f32312d34352d33342d335f3531322e676966" width="220" alt="Animated GIF" />
+
 </div>
 
 ---
@@ -67,7 +70,5 @@ Open to collaborations, innovative projects, and opportunities in AI & Automatio
 <div align="center">
 
 **Think. Build. Automate. Innovate.**
-
-<img src="https://camo.githubusercontent.com/e3f98646b71c4e615131c1a64c8bba22ab1038ed9875f57925f0631ac4eb6006/68747470733a2f2f63646e2e706978616261792e636f6d2f616e696d6174696f6e2f323032342f30352f31362f32312f34352f32312d34352d33342d335f3531322e676966" width="220" alt="Animated GIF" />
 
 </div>
