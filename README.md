@@ -4,167 +4,81 @@
 
 ### AI & Automation Engineer
 
-**Building Intelligent Systems Through AI & Automation.**
+*Building Intelligent Systems Through AI & Automation.*
 
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Huzaifashah08)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-huzaifa-shah-b9471b395/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:muhammadhuzaifashahbusiness@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Huzaifashah08)
 
 </div>
 
 ---
 
-## About Me
+## 👨‍💻 About Me
 
-I'm an **AI & Automation Engineer** interested in building intelligent systems, automating workflows, and developing practical digital products.
+I'm an **AI & Automation Engineer** passionate about building intelligent systems, automating processes, and developing practical digital products.
 
-My work focuses on connecting technologies, solving real-world problems, and turning ideas into functional solutions.
+- ⚡ Workflow Automation with n8n, APIs & Webhooks
+- 🤖 Exploring AI, Machine Learning & LLMs
+- 🐍 Python Development & Data Analytics
+- 🚀 Building SaaS Products & Startup Concepts
 
-- Building automation workflows with **n8n, APIs, and webhooks**.
-- Exploring **Artificial Intelligence, Machine Learning, and LLMs**.
-- Developing Python-based applications and analytical tools.
-- Experimenting with SaaS products and startup concepts.
-- Continuously learning, building, and improving.
+> Turning ideas into intelligent solutions.
 
-> I believe technology should make complex things simpler.
+## 🛠️ Tech Stack
 
----
+**Languages & Data**
 
-## Technical Stack
-
-### Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white)
 
-### AI & Machine Learning
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=flat-square)
-![Generative AI](https://img.shields.io/badge/Generative_AI-8A63D2?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat-square)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-2563EB?style=flat-square)
+**AI & Automation**
 
-### Automation & Integration
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-009688?style=flat-square)
-![Webhooks](https://img.shields.io/badge/Webhooks-334155?style=flat-square)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
+![OpenAI](https://img.shields.io/badge/LLMs-412991?style=flat-square&logo=openai&logoColor=white)
+![API](https://img.shields.io/badge/API_Integration-005571?style=flat-square)
 
-### Development Tools
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+**Tools**
+
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=androidstudio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
----
+## 🚀 Featured Projects
 
-## Featured Projects
+| Project | Description | Technologies |
+|---|---|---|
+| **Order Anomaly Detection Engine** | AI-powered logistics risk detection and SLA escalation. | n8n, LLMs, APIs |
+| **Weather Email Automation** | Automated weather updates delivered through email. | n8n, APIs |
+| **Student Performance Analyzer** | Academic analytics, grading and performance visualization. | Python, Pandas, Matplotlib |
+| **DIP N' STICK** | Food brand website and digital presence. | Web Development |
+| **FORMÉ** | Curated men's fashion e-commerce concept. | Web Development |
+| **MENUO** | Restaurant and hotel discovery platform. | Product Development |
+| **SmartKick** | AI-powered football tracking and coaching concept. | AI, Sports Tech |
 
-### AI & Automation
-
-**1. Automated Order Anomaly Detection & SLA Escalation Engine**
-
-An intelligent logistics automation workflow designed to identify unusual order conditions, evaluate delivery risks, and route alerts based on risk levels.
-
-- n8n workflow automation
-- LLM-powered anomaly analysis
-- Order data normalization
-- Risk classification and escalation
-- Notification and alert management
-
-**2. Weather Email Automation**
-
-An automated workflow that retrieves weather information and delivers updates through email.
-
-- API integration
-- Weather data retrieval
-- Automated email notifications
-- n8n workflow design
-
-### Python & Data Analytics
-
-**3. AI Student Performance Analyzer**
-
-A Python-based application that analyzes student academic performance and generates useful insights.
-
-- Python and Pandas
-- CSV data processing
-- Grade and percentage calculations
-- Strongest and weakest subject identification
-- Matplotlib performance visualization
-- Automated improvement recommendations
-
-### Digital Products & Entrepreneurship
-
-**4. DIP N' STICK — Food Brand Website**
-
-A digital presence for a food brand featuring its menu, products, pricing, and business information.
-
-**5. FORMÉ — Fashion E-commerce Platform**
-
-A men's fashion platform focused on curated outfits, modern luxury aesthetics, and complete styling combinations.
-
-**6. MENUO — Restaurant Discovery Platform**
-
-A restaurant and hotel discovery concept designed to help people explore menus, compare prices, and discover dining options.
-
-**7. SmartKick — AI Sports Technology**
-
-An innovative sports technology concept exploring smart football tracking, performance metrics, and AI-powered coaching insights.
-
----
-
-## Current Interests
-
-- Artificial Intelligence & Intelligent Systems
-- Business Process Automation
-- SaaS Development
-- API Integrations
-- Machine Learning
-- Entrepreneurship & Product Innovation
-
----
-
-## Beyond Technology
-
-When I'm not building something, I'm usually exploring other interests.
-
-- ♟️ Chess — strategy and critical thinking.
-- 🎮 Gaming — Call of Duty.
-- 🏎️ Motorsports — speed, engineering, and competition.
-- 📚 Reading — learning through books.
-- 💼 Business & Entrepreneurship.
-- 🚀 Exploring startup ideas.
-- 🧩 Problem-solving and logical thinking.
-
----
-
-## GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Huzaifashah08&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF)
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Huzaifashah08&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifashah08&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9)
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifashah08&layout=compact&theme=tokyonight&hide_border=true" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Huzaifashah08&theme=github-dark-blue&hide_border=true&background=0D1117)
+<img width="95%" src="https://streak-stats.demolab.com?user=Huzaifashah08&theme=tokyonight&hide_border=true" />
 
 </div>
 
----
+## ♟️ Beyond Code
 
-## Let's Connect
+Chess • Gaming • Motorsports • Reading • Business • Entrepreneurship
 
-I'm always interested in technology, collaboration, innovative ideas, and opportunities to build meaningful products.
+## 🤝 Let's Connect
+
+Open to collaborations, innovative projects, and opportunities in AI & Automation.
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/muhammad-huzaifa-shah-b9471b395/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammadhuzaifashahbusiness@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/Huzaifashah08)
-
-<br>
 
 **Think. Build. Automate. Innovate.**
+
+<img src="https://camo.githubusercontent.com/e3f98646b71c4e615131c1a64c8bba22ab1038ed9875f57925f0631ac4eb6006/68747470733a2f2f63646e2e706978616261792e636f6d2f616e696d6174696f6e2f323032342f30352f31362f32312f34352f32312d34352d33342d335f3531322e676966" width="220" alt="Animated GIF" />
 
 </div>
