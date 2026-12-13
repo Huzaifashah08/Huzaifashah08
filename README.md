@@ -55,17 +55,6 @@ I'm an **AI & Automation Engineer** passionate about building intelligent system
 | **MENUO** | Restaurant and hotel discovery platform. | Product Development |
 | **SmartKick** | AI-powered football tracking and coaching concept. | AI, Sports Tech |
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Huzaifashah08&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Huzaifashah08&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://streak-stats.demolab.com?user=Huzaifashah08&theme=tokyonight&hide_border=true" />
-
-</div>
 
 ## ♟️ Beyond Code
 
