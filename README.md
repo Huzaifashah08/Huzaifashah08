@@ -46,14 +46,14 @@ I'm an **AI & Automation Engineer** who builds tools, automations and smart solu
 | Project | Description |
 |---|---|
 | **[Wanderly — AI Travel Assistant](https://github.com/Huzaifashah08/wanderly-ai-travel-assistant)** | AI-powered travel platform with destination discovery, conversational travel assistance, personalized multi-day itinerary generation and trip budget tracking. Built with Next.js, React, TypeScript and OpenRouter. |
-| **Order Anomaly Detection Engine** | AI-powered logistics risk detection with SLA escalation |
+| **Order Anomaly Detection Engine** <sub>In Progress</sub> | AI-powered logistics risk detection with SLA escalation |
 | **[Weather Email Automation](https://github.com/Huzaifashah08/Weather-Email-Automation)** | Automated weather updates delivered by email |
-| **Student Performance Analyzer** | Grading analytics and performance visualization |
+| **Student Performance Analyzer** <sub>In Progress</sub> | Grading analytics and performance visualization |
 | **[QR Code Generator](https://github.com/Huzaifashah08/QR-Code-Generator)** | SaaS-style QR code tool with logo and share options |
-| **Chess GUI Game** | Chess game with real movements and custom pieces |
+| **Chess GUI Game** <sub>In Progress</sub> | Chess game with real movements and custom pieces |
 | **[DIP N' STICK](https://dipnsticks.github.io/)** | Food brand website and digital presence |
-| **FORMÉ** <sub>🚧 In Progress</sub> | Curated men's fashion e-commerce concept |
-| **MENUO** <sub>🚧 In Progress</sub> | Restaurant and hotel discovery platform |
+| **FORMÉ** <sub>In Progress</sub> | Curated men's fashion e-commerce concept |
+| **MENUO** <sub>In Progress</sub> | Restaurant and hotel discovery platform |
 
 ---
 
