@@ -24,7 +24,7 @@ I'm an **AI & Automation Engineer** who builds tools, automations and smart solu
 
 - Building AI-powered workflows with n8n, APIs and LLMs
 - Analysing data and building products with Python
-- Creating interactive tools, dashboards and SaaS concepts
+- Creating interactive web applications, AI-powered tools and SaaS concepts
 
 *"Making complex things look **Not So Tough**."*
 
@@ -34,10 +34,10 @@ I'm an **AI & Automation Engineer** who builds tools, automations and smart solu
 
 | | |
 |---|---|
-| **AI & Automation** | n8n · LLMs · APIs |
+| **AI & Automation** | n8n · LLMs · APIs · OpenRouter |
 | **Python & Data** | Python · Pandas · Matplotlib |
-| **Web** | HTML · CSS · JavaScript |
-| **Systems & Backend** | C++ · Node.js |
+| **Web** | HTML · CSS · JavaScript · React · Next.js |
+| **Systems & Backend** | C++ · Node.js · TypeScript |
 
 ---
 
@@ -45,6 +45,7 @@ I'm an **AI & Automation Engineer** who builds tools, automations and smart solu
 
 | Project | Description |
 |---|---|
+| **[Wanderly — AI Travel Assistant](https://github.com/Huzaifashah08/wanderly-ai-travel-assistant)** | AI-powered travel platform with destination discovery, conversational travel assistance, personalized multi-day itinerary generation and trip budget tracking. Built with Next.js, React, TypeScript and OpenRouter. |
 | **Order Anomaly Detection Engine** | AI-powered logistics risk detection with SLA escalation |
 | **Weather Email Automation** | Automated weather updates delivered by email |
 | **Student Performance Analyzer** | Grading analytics and performance visualization |
